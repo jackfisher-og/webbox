@@ -1,0 +1,8 @@
+LICENSE
+pyproject.toml
+webbox/__init__.py
+webbox.egg-info/PKG-INFO
+webbox.egg-info/SOURCES.txt
+webbox.egg-info/dependency_links.txt
+webbox.egg-info/requires.txt
+webbox.egg-info/top_level.txt
